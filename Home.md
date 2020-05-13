@@ -4,5 +4,5 @@
 
 ***
 
-
+[Ogłoszenie - Szukamy stałych redaktorów](https://github.com/Zieba-Games/Znajd-ukryty-skarb/wiki/Szukamy-sta%C5%82ych-redaktor%C3%B3w-Wiki)
 
